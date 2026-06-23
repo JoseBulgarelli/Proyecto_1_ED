@@ -1,3 +1,7 @@
+//Clase que define los atributos y métodos de un Pair.
+//Las funcionalidades de esta clase son: Definir la comparación entre un Pair y otro Pair
+//a partir de sus keys y como se imprime un Pair en pantalla.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 #include <iostream>

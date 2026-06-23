@@ -1,3 +1,6 @@
+//Clase que define los atributos y métodos de un Node.
+//Las funcionalidades de esta clase son: Crear un nodo con o sin elemento.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 template <typename E>
 

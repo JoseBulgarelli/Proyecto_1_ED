@@ -1,3 +1,9 @@
+//Clase que define los atributos y métodos de un MinHeap.
+//Las funcionalidades de esta clase son: Agregar elementos al heap, eliminar el primer elemento del heap,
+//eliminar un elemento específico del heap por posición, ver su primer elemento,
+//ver el tamaño del heap, imprimir el heap en consola y borrarse a sí misma, junto a sus funciones privadas
+//para ayudar a las otras funciones.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 #include <stdexcept>

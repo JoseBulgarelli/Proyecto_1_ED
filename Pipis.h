@@ -1,3 +1,8 @@
+//Clase que define los atributos y métodos de un "Pipis" (nodo para el grafo).
+//Las funcionalidades de esta clase son: Agregar un vecino a la lista de 'amigos', cambiar y
+//obtener su nombre y lista de vecinos, obtener su posición 'x' y 'y', obtener su estado de visitado,
+//cambiar su estado de visitado y como se imprime en consola.
+//Creadores: Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 #include <string>

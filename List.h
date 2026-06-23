@@ -1,3 +1,8 @@
+//Clase abstracta List.
+//Los métodos abstractos de esta clase son: Agregar elementos a la lista, eliminar elementos de la lista,
+//ver sus elementos, cambiar la posición actual en la lista, revisar si esta al inicio, final o la posición actual,
+//ver el tamaño de la lista, imprimir la lista en consola y borrarse a sí misma.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 template <typename E>

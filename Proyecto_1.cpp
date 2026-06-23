@@ -1,10 +1,7 @@
-// Those who cook
-
-
-//tachyon es una tonta
-
-
-// Sexo gay
+//Archivo principal del proyecto.
+//Contiene las funciones para los distintos algoritmos de búsqueda de grafos.
+//Tiene funciones para la creación de los grafos en pantalla con SFML.
+//Creadores: Jose Alberto Bulgarelli e Ignacio Castillo
 
 #include <iostream>
 #include <stdexcept>
@@ -104,6 +101,7 @@ List<Pair<Pipis, Pipis>>* busquedaEnProfundidad(Pipis nodoActual, List<Pipis>* e
         }
         else if (!nodoActual.amigos->atEnd() && yaExiste) {
             nodoActual.amigos->next();
+            ultimoCiclo = false;
         }
         else if (!pila->isEmpty()) {
             pila->pop();
@@ -179,8 +177,9 @@ List<Pair<Pipis, Pipis>>* busquedaEnAnchura(Pipis nodoActual, List<Pipis>* escan
         }
         else if (!nodoActual.amigos->atEnd() && yaExiste) {
             nodoActual.amigos->next();
+            ultimoCiclo = false;
         }
-        else {
+        else if (!cola->isEmpty()) {
             nodoActual = cola->dequeue();
             nodoActual.amigos->goToStart();
         }
@@ -268,7 +267,8 @@ List<Pair<Pipis, Pipis>>* algoritmoDeKruskal() {
 }
 
 List<Pair<Pipis, Pipis>>* algoritmoDeDijkstra() {
-
+    List<Pair<Pipis, Pipis>>* ordenAlgoritmoDeDijkstra = new LinkedList<Pair<Pipis, Pipis>>();
+    return ordenAlgoritmoDeDijkstra;
 }
 
 List<Pair<Pipis, Pipis>>* algoritmoArana(Pipis nodoActual, List<Pipis>* escandalosos) {
@@ -429,7 +429,7 @@ int main() {
     int cantidadNodos = 100;
     int PipisNumber = 1;
     int distanciaMax = 8;
-    int amigosMax = 4;
+    int amigosMax = 6;
     Pipis amigo;
     List<Pair<string, double>>* amigos = new LinkedList<Pair<string, double>>();
     List<Pipis>* escandalosos = new LinkedList<Pipis>();
@@ -492,7 +492,7 @@ int main() {
                                 arcos = busquedaEnAnchura(nodoInicialPipis, escandalosos);
                             }
                             else if (tipoDeGrafo == "Prim") {
-                                //arcos = algoritmoDePrim(nodoInicialPipis, escandalosos);
+                                arcos = algoritmoDePrim(nodoInicialPipis, escandalosos);
                             }
                         }
                     }

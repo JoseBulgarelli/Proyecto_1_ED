@@ -1,3 +1,7 @@
+//Clase que define los atributos y métodos de un Linked Stack.
+//Las funcionalidades de esta clase son: Agregar elementos a la pila, eliminar el primer elemento de la pila,
+//ver su primer elemento, ver el tamaño de la pila, imprimir la lista en consola y borrarse a sí misma.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 #include <stdexcept>

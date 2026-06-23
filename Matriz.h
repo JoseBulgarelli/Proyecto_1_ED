@@ -1,3 +1,7 @@
+//Clase que define los atributos y métodos de una Matriz.
+//Las funcionalidades de esta clase son: Agregar elementos a la matriz, cambiar un elemento de la matriz,
+//ver la cantidad de filas y de columnas y borrarse a si misma.
+//Creadores: El profe, Jose Alberto Bulgarelli e Ignacio Castillo.
 #pragma once
 
 #include <stdexcept>
@@ -53,6 +57,6 @@ public:
 		return columns;
 	}
 
-	// Me acabo de soñar sum "find()" o algo asi entonces le das el elemento y busca everywhere avr donde esta y te devuelve sus coordenadas
+	// Me acabo de soñar about sum "find()" or sum shi entonces le hiteas el element illo y e buca everywhere avr donde encontrar y te returnea back SUS X/Y minecraft
 	
 };
